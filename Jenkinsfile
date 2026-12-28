@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Test') {
             steps {
-                sh 'python3 -m unittest -v'
+                sh 'python3 -m pytest -v --junitxml=results.xml'
             }
         }
     }
